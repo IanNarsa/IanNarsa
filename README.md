@@ -34,7 +34,13 @@ Marketing campaign data analysis: a multi-dimensional PivotTable investigation u
 - 🚧 *FP&A Agent* and *Data Analytics Agent* — planned, applying AI-agent concepts to finance and data analytics workflows
 
 ### ✍️ Beyond code
-I write and share BI/analytics thinking through **Play With Data**, and I'm working on a book exploring critical thinking, root cause analysis, and Kaizen for Indonesian organizational contexts.
+I believe good business analysis goes beyond technology — it starts with asking the right questions, understanding the underlying problems, and finding meaningful ways to improve.
+
+Through Play With Data, I explore and share ideas around data analytics, business intelligence, and evidence-based decision-making.
+
+I'm also learning about critical thinking, root cause analysis, and Kaizen, exploring how these principles can be applied to improve problem-solving and continuous improvement in organizations, especially in Indonesia.
+
+For me, data provides evidence, critical thinking provides perspective, and continuous improvement turns insights into action.
 
 ### 🔗 Connect
 [LinkedIn](https://www.linkedin.com/in/septian-narsa-putra/)
