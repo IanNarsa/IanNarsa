@@ -1,18 +1,24 @@
 # Hi, I'm Septian 👋
 
-**Business Analyst → Data Analytics → Finance Analytics**
+## Business Analyst
 
-I'm an IT Business Analyst with 6+ years across enterprise projects — customer loyalty platforms, ERP integration, HRIS implementation, and digital banking. I'm now building great skills in data analytics, with the long-term goal of moving into **Finance Data Analytics**.
+**Business Processes | Enterprise Systems | Data Analytics**
+
+IT Business Analyst with experience across enterprise systems, system integration, and business process analysis.
+
+Currently expanding my analytical capabilities in supply chain management, operational performance, and data analytics to support data-driven business decisions.
 
 ---
 
 ### 🎯 What I'm doing right now
-- Sharpening applied statistics, SQL window functions, and data storytelling
-- Building applied data analytics portfolios (BI dashboards, revenue analytics) as the foundation for Finance Data Analytics
-- Translating business-analyst instincts (root cause analysis, process rigour) into data-driven finance use cases
+- Strengthening analytical capabilities through applied statistics, SQL window functions, and data storytelling.
+- Developing practical analytics projects focused on supply chain performance, logistics, inventory, and business operations.
+- Building BI dashboards and analytical models to explore operational efficiency, revenue performance, and financial implications.
+- Applying business analysis approaches — including root cause analysis, process mapping, and requirements analysis — to turn business problems into data-driven insights.
+- Exploring how data analytics and enterprise systems can support better business processes and operational decisions.
 
 ### 🛠️ Stack
-`Python` · `SQL` · `Google BigQuery` · `Looker Studio` · `Excel`
+`Python` · `SQL` · `Google BigQuery` · `Looker Studio` · `Excel`, `BPMN`
 
 ### 📜 Certifications
 - [BCGX - Forage Campaign Performance Analysis](https://www.theforage.com/completion-certificates/SKZxezskWgmFjRvj9/Pchc5rEGyCeozqY5Z_SKZxezskWgmFjRvj9_6a4b711d8df266974f4f2f15_1784542510531_completion_certificate.pdf)
