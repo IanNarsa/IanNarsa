@@ -25,13 +25,14 @@ Currently expanding my analytical capabilities in supply chain management, opera
 - [Lean Management & Manufacturing Expert](https://www.virtualbadge.io/certificate-validator?credential=5d0dcba4-c51c-49d9-ab92-589a62947435)
 
 ### 📂 Featured Projects
-- **[hospitality-business-intelligence-analytics](https://github.com/IanNarsa/hospitality-business-intelligence-analytics)** — End-to-end BI case study (Python, BigQuery, Looker Studio) for a boutique hotel: from raw data to business-ready dashboards.
-- **[FMCG-revenue-analytics](https://github.com/IanNarsa/FMCG-revenue-analystics)** — Revenue analytics case study modeled on FMCG business questions (e.g. Cimory-style revenue analyst use cases).
-- **[Campaign Performance Analysis](https://github.com/IanNarsa/campaign-analytics)**
-Marketing campaign data analysis: a multi-dimensional PivotTable investigation uncovers a customer-type × campaign crossover effect that contradicts the initial "Campaign B wins" conclusion — with direct implications for budget allocation.
-`Excel` `PivotTable` `Statistical Analysis`
-- **[ETL-Python](https://github.com/IanNarsa/ETL-Python)** — Extract–Transform–Load pipeline built with Bonobo Python.
-- 🚧 *FP&A Agent* and *Data Analytics Agent* — planned, applying AI-agent concepts to finance and data analytics workflows
+
+- **[bali-esg-infrastructure-readiness](https://github.com/IanNarsa/bali-esg-infrastructure-readiness)** — ESG & capacity-headroom case study assessing whether Bali's water and electricity infrastructure (2018–2025) can support Indonesia's upcoming International Financial Center (PFII). `Python` `ESG Analytics`
+- **[Drug-Dispending-Analysis](https://github.com/IanNarsa/Drug-Dispending-Analysis)** — Healthcare data analytics project examining hospital drug dispensing patterns through data validation, exploratory data analysis (EDA), and statistical visualization. `Python` `Pandas`
+- **[hospitality-business-intelligence-analytics](https://github.com/IanNarsa/hospitality-business-intelligence-analytics)** — End-to-end cloud BI pipeline uncovering OTA channel dominance and seasonal demand patterns for a boutique hotel. `Python` `BigQuery` `Looker Studio`
+- **[FMCG-revenue-analystics](https://github.com/IanNarsa/FMCG-revenue-analystics)** — Pareto and channel-mix analysis on a Rp2.58B FMCG portfolio, exposing margin-eroding "dead weight" SKUs and institutional-channel growth opportunities. `Python` `Revenue Analytics`
+- **[BusinessProcess_ServiceDesk](https://github.com/IanNarsa/BusinessProcess_ServiceDesk)** — End-to-end ITSM business analysis and system design case study covering As-Is/To-Be workflows, automated technician assignment, asset registry, and field service reporting. `BPMN` `System Design`
+- **[campaign-analytics](https://github.com/IanNarsa/campaign-analytics)** — Multi-dimensional PivotTable investigation uncovering a customer-type × campaign crossover effect that reverses initial campaign-winner assumptions for budget allocation. `Excel` `Statistical Analysis`
+- 🚧 **Planned:** *FP&A Agent* and *Data Analytics Agent* — applying AI-agent workflows to financial planning and data analysis.
 
 ### ✍️ Beyond code
 I believe good business analysis goes beyond technology — it starts with asking the right questions, understanding the underlying problems, and finding meaningful ways to improve.
