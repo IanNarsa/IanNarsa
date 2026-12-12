@@ -4,9 +4,11 @@
 
 **Business Processes | Enterprise Systems | Data Analytics**
 
-IT Business Analyst with experience across enterprise systems, system integration, and business process analysis.
+Business Analyst with experience across enterprise systems, system integration, database management, and business process analysis.
 
-Currently expanding my analytical capabilities in supply chain management, operational performance, and data analytics to support data-driven business decisions.
+Experienced in translating business requirements into system documentation, analyzing operational data, supporting system integration testing, and coordinating with technical teams and business stakeholders.
+
+Currently strengthening my capabilities in healthcare data analytics, hospitality, supply chain, operational reporting, SQL-based analysis, and information system optimization.
 
 ---
 
