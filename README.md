@@ -8,7 +8,7 @@ Business Analyst with experience across enterprise systems, system integration, 
 
 Experienced in translating business requirements into system documentation, analyzing operational data, supporting system integration testing, and coordinating with technical teams and business stakeholders.
 
-Currently strengthening my capabilities in healthcare data analytics, hospitality, supply chain, operational reporting, SQL-based analysis, and information system optimization.
+Currently strengthening my capabilities in data analytics, supply chain, operational reporting, SQL-based analysis, and information system optimization.
 
 ---
 
